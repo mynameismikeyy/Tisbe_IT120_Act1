@@ -5,3 +5,9 @@ Gender: Male
 Age: 21
 Birthday: 08-16-2004
 Contacts: 09811036650
+Birth of Place: Magallanes ADN
+Religion: Roman Catholic
+Father’s Name: Antonio R. Tisbe Jr.
+Occupation: Construction Worker
+Mother’s Name: Mercedes M. Tisbe
+Occupation: House Wife
