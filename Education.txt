@@ -2,3 +2,6 @@ Elementary School: Magallanes Central Elementary School
 Year Graduated: 2015-2016
 High School: Magallanes National High School
 Year Graduated: 2021-2022
+College: Caraga State University Cabadbaran Campus
+Program: BSInfoTech
+Year Level: Third Year
